@@ -6,7 +6,10 @@
 <title>Constructora Casa Campo</title>
 <meta name="claude:search" content="Sitio web de una constructora chilena de construcción y mantención para la agroindustria, oficinas y viviendas. Muestra servicios, un portafolio de quince obras con galerías de fotos por etapa de avance, la empresa y el contacto. Diseño sobrio en grafito y bronce con fotos de galpones y oficinas.">
 <meta name="description" content="Constructora Casa Campo: construcción y servicios generales para la agroindustria, oficinas y viviendas en las regiones Metropolitana, de O'Higgins y del Maule.">
-<link rel="icon" href="img/CasaCampo_icono_claro.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -265,14 +268,14 @@ document.getElementById('steps').innerHTML=STEPS.map(([t,d])=>`<div><h3>${t}</h3
 const OBRAS=[
  {t:'Quelen Fruit, packing Merquén',k:'Agroindustria',y:'2021–2022',l:'Paine, Región Metropolitana',d:'Construcción de oficinas, comedores, baños y bodega de químicos, con terminaciones generales.',f:'obra08',c:'055',n:['001','007','016','024','034','055','056','069','085']},
  {t:'Agrícola San Ricardo',k:'Oficinas',y:'2022',l:'San Rafael, Talca, Región del Maule',d:'Terminaciones de la construcción de oficinas.',f:'obra01',c:'029',n:['001','004','011','018','019','025','029','032','033','036']},
- {t:'Casa Provenzal',k:'Remodelación',y:'2022–2024',l:'Club de Golf Las Araucarias, Linderos',d:'Remodelación con cambio de pisos, revestimientos y pintura.',f:'obra04',c:'073',n:['015','019','024','052','066','071','072','073','075']},
  {t:'Pacific Nut',k:'Agroindustria',y:'2023',l:'San Francisco de Mostazal, Región de O’Higgins',d:'Revestimiento en panelería de la sala de proceso de nueces.',f:'obra07',c:'011',n:['002','004','005','008','011','012','016','017','021']},
  {t:'Vino Bello',k:'Pavimentos',y:'2023',l:'Santa Cruz, Región de O’Higgins',d:'Cuadratura de radieres e instalación de porcelanato en corredores y terrazas.',f:'obra09',c:'027',n:['004','007','011','014','016','018','024','027','028']},
+ {t:'Casa Provenzal',k:'Remodelación',y:'2023',l:'Club de Golf Las Araucarias, Linderos',d:'Remodelación con cambio de pisos, revestimientos y pintura.',f:'obra04',c:'073',n:['015','019','024','052','066','071','072','073','075']},
  {t:'Vivienda en Santa Cruz',k:'Obra gruesa',y:'2024',l:'Santa Cruz, Región de O’Higgins',d:'Obra gruesa de vivienda: excavaciones, fundaciones, albañilería y estructura de techumbre.',f:'obra03',c:'050',n:['005','009','017','018','019','027','034','036','050']},
  {t:'El Carmelo, Yerbas Buenas',k:'Agroindustria',y:'2024',l:'Yerbas Buenas, Región del Maule',d:'Andén de carga, prefríos y patio de enmallado.',f:'obra05',c:'017',n:['001','004','005','013','015','017','024','030','032','035']},
  {t:'El Carmelo, Buin',k:'Agroindustria',y:'2024',l:'Buin, Región Metropolitana',d:'Galpón en panelería Isopol para el montaje de un packing de cerezas, con andenes de carga.',f:'obra06',c:'012',n:['001','007','008','012','017','018','027','030','038','041','042']},
  {t:'Agrovic',k:'Oficinas',y:'2024',l:'San Miguel El Huique, Región de O’Higgins',d:'Altillo de oficinas sobre oficinas existentes, con exoesqueleto metálico fabricado para el envigado.',f:'obra02',c:'011',n:['001','006','009','011','015','015c','053','054','059','063','075','080','088']},
- {t:'Vivienda particular, Chépica',k:'Remodelación',y:'2024–2025',l:'Chépica, Región de O’Higgins',d:'Remodelación completa: demolición interior, terminaciones, cocina, baños y quincho con piso de ladrillo.',f:'obra15',c:'125',n:['042','052','087','112','125','151','157','169','185']},
+ {t:'Vivienda particular, Chépica',k:'Remodelación',y:'2025',l:'Chépica, Región de O’Higgins',d:'Remodelación completa: demolición interior, terminaciones, cocina, baños y quincho con piso de ladrillo.',f:'obra15',c:'125',n:['042','052','087','112','125','151','157','169','185']},
  {t:'Agrícola S y G',k:'Oficinas',y:'2025–2026',l:'San Miguel El Huique, Palmilla, Región de O’Higgins',d:'Oficinas en dos pisos con estructura Metalcom: radier, estructura, revestimiento exterior y terminaciones.',f:'obra10',c:'249',n:['023','054','131','155','175','179','249','267','272']},
  {t:'Pacific Nut, sala de envasado',k:'Agroindustria',y:'2026',l:'San Francisco de Mostazal, Región de O’Higgins',d:'Revestimiento de la sala de envasado en panelería Isopol: muros, cielo y puertas.',f:'obra14',c:'092',n:['008','032','044','049','057','067','080','088','092']},
  {t:'Hotel Viña La Playa',k:'Hotelería',y:'2026',l:'Peralillo, Región de O’Higgins',d:'Remodelación de 14 habitaciones y del bar del hotel.',f:'obra13',c:'140',n:['011','020','038','055','140','153','172','178','182','200','208']},
