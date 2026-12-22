@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constructora Casa Campo</title>
+<meta name="claude:search" content="Sitio web de una constructora chilena de construcción y mantención para la agroindustria, oficinas y viviendas. Muestra servicios, un portafolio de quince obras con galerías de fotos por etapa de avance, la empresa y el contacto. Diseño sobrio en grafito y bronce con fotos de galpones y oficinas.">
+<meta name="description" content="Constructora Casa Campo: construcción y servicios generales para la agroindustria, oficinas y viviendas en las regiones Metropolitana, de O'Higgins y del Maule.">
+<link rel="icon" href="img/CasaCampo_icono_claro.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#16191c);--alt:light-dark(#f1eee8,#1e2226);--ink:light-dark(#23282d,#ece8e1);--mute:light-dark(#5d636a,#a6a39d);
+ --line:light-dark(#dcd7ce,#33383e);--gra:#23282d;--bro:light-dark(#8c6d3f,#c9a978);--bro2:#c9a978;--oli:#5e7442}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:500;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px}
+p{margin:0 0 1em}a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{font-size:19px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:2px;text-decoration:none;font:500 16px "Space Grotesk",sans-serif;border:1px solid transparent;cursor:pointer}
+.btn.p{background:var(--bro2);color:#23282d}.btn.p:hover{background:#d9bd92}
+.btn.g{border-color:rgba(255,255,255,.5);color:#fff}.btn.g:hover{border-color:#fff}
+:focus-visible{outline:2px solid var(--bro2);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:var(--gra);color:#f4f0e8}
+header .in{display:flex;align-items:center;gap:24px;height:68px;padding-inline:max(5vw,16px);max-width:none}
+header .logo img{height:42px;width:auto}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:10px 12px;font-size:16px;white-space:nowrap;color:#d9d4ca}
+nav a:hover{color:#fff}
+nav a.cta{background:var(--bro2);color:#23282d;border-radius:2px;margin-left:8px}
+@media(max-width:860px){header .in{flex-wrap:wrap;height:auto;padding-block:10px;gap:6px}nav{margin-left:0;width:100%}nav a{padding:8px 10px}nav a.cta{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;background:var(--gra);color:#fff;min-height:min(86vh,760px);display:grid;align-items:end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(35,40,45,.35) 0%,rgba(28,32,36,.55) 40%,rgba(28,32,36,.9) 100%)}
+.hero .in{position:relative;z-index:1;width:100%;padding-block:clamp(40px,7vw,88px)}
+.hero h1{font-size:clamp(36px,5.4vw,64px);max-width:16ch}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:52ch;color:#e6e1d8}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 48px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.22)}
+.facts b{display:block;font:500 clamp(28px,3vw,38px)/1 "Space Grotesk",sans-serif;color:var(--bro2)}
+.facts span{font-size:15px;color:#cfc9bf}
+
+/* servicios */
+.srv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.srv article{background:var(--bg);padding:28px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start}
+.srv svg{width:56px;height:56px}
+.srv h3{margin-bottom:.3em}.srv p{margin:0;color:var(--mute);font-size:16px}
+
+.mnt{margin-top:36px;background:var(--gra);color:#ece8e1;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+.mnt h3{font-size:clamp(24px,2.6vw,32px);color:var(--bro2)}.mnt .mh p{color:#cfc9bf;margin:0}
+.mnt ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
+.mnt li{background:#2e343a;padding:12px 16px 12px 38px;position:relative;font-size:16px;line-height:1.35}
+.mnt li::before{content:"";position:absolute;left:16px;top:17px;width:10px;height:10px;background:var(--bro2);border-radius:2px}
+@media(max-width:820px){.mnt{grid-template-columns:minmax(0,1fr)}}
+.sub{margin-top:48px;font-size:24px}
+.sub+.srv{margin-top:16px}
+/* obras */
+#obras{background:var(--alt)}
+.ohead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 32px}
+.filt button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Jost,sans-serif;border-radius:22px;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--gra);border-color:var(--gra);color:#fff}
+:root[data-theme=dark] .filt button[aria-pressed=true]{background:var(--bro2);color:#23282d}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .filt button[aria-pressed=true]{background:var(--bro2);color:#23282d;border-color:var(--bro2)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px}
+.card{background:var(--bg);border:0;padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#2b3035}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card .tx{padding:18px 20px 22px}
+.card .k{font-size:14px;color:var(--bro)}
+.card h3{margin:.25em 0 .35em}
+.card .pl{font-size:15px;color:var(--mute);margin:0}
+.card .more{margin-top:12px;font-size:15px;color:var(--bro);font-weight:500}
+
+/* proceso */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px;margin-top:40px;counter-reset:s}
+.steps div{border-top:2px solid var(--bro);padding-top:18px}
+.steps h3{font-size:19px}
+.steps p{color:var(--mute);font-size:16px;margin:0}
+
+/* empresa */
+#empresa{background:var(--gra);color:#ece8e1}
+#empresa .lead{color:#bdb8b0}
+.mv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:40px}
+.mv article{border:1px solid #3d434a;padding:28px}
+.mv h3{color:var(--bro2)}
+.mv p{margin:0;color:#d6d1c8}.mv .pend{color:#9d988f;font-style:italic;margin:0}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:24px}
+.team article{display:flex;gap:18px;align-items:center;background:#2b3036;padding:22px}
+.team .av{flex:none;width:56px;height:56px;border-radius:50%;background:var(--bro2);color:#23282d;display:grid;place-items:center;font:600 20px "Space Grotesk",sans-serif}
+.team h3{margin:0;font-size:19px}.team p{margin:0;color:#bdb8b0;font-size:15px}
+.vals,.why{margin-top:36px}.vals h3,.why h3{color:var(--bro2)}.vals>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}.vals article{background:#2b3036;padding:22px}.vals b{display:block;font:500 19px "Space Grotesk",sans-serif;margin-bottom:6px}.vals p{margin:0;color:#bdb8b0;font-size:16px}.why ul{margin:0;padding-left:1.2em;max-width:70ch;color:#d6d1c8}.why li{margin-bottom:.5em}
+.zonas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.zonas span{border:1px solid #4a5058;padding:8px 16px;border-radius:20px;font-size:15px}
+
+/* clientes */
+.cli{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cli{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}.cli span{background:#fff;border:1px solid var(--line);color:#23282d;min-height:96px;display:grid;place-items:center;text-align:center;padding:14px 18px;font:500 20px/1.15 "Space Grotesk",sans-serif;letter-spacing:-.01em}.cli .lg small{display:block;margin-top:6px;font:14px Jost,sans-serif;color:#5d636a}.cli .lg img{max-height:64px;max-width:160px;width:100%;object-fit:contain}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+
+/* contacto */
+#contacto{background:var(--bro2);color:#23282d}
+#contacto .lead{color:#3b3730}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.cbox{background:#23282d;color:#ece8e1;padding:32px}
+.cbox dl{margin:0;display:grid;gap:18px}
+.cbox dt{font-size:14px;color:#a6a39d}
+.cbox dd{margin:0;font:500 19px "Space Grotesk",sans-serif;overflow-wrap:anywhere}
+.cbox dd a{color:var(--bro2)}
+.cbox .pend{color:#8a867f;font-style:italic;font-family:Jost,sans-serif;font-weight:400}
+.cacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#contacto .btn.p{background:#23282d;color:#f4f0e8}#contacto .cbox .btn.p{background:var(--bro2);color:#23282d}#contacto .cbox .btn.p+.btn.p{background:none;border-color:#5a6068;color:#ece8e1}
+
+footer{background:#1b1f23;color:#a6a39d;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer img{height:30px;width:auto}
+
+/* galería */
+dialog{border:0;padding:0;width:min(1200px,100vw);max-width:100vw;height:min(92vh,900px);max-height:100vh;background:#16191c;color:#ece8e1}
+dialog::backdrop{background:rgba(10,12,14,.82)}
+.dlg{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%}
+.dh{display:flex;gap:16px;align-items:start;justify-content:space-between;padding:18px 20px 12px}
+.dh h3{margin:0 0 .2em}.dh p{margin:0;font-size:15px;color:#bdb8b0;max-width:70ch}
+.dh .k{color:var(--bro2);font-size:14px}
+.x{flex:none;width:44px;height:44px;border:1px solid #444a51;background:none;color:#fff;font-size:22px;cursor:pointer}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0}
+.track figure{flex:0 0 100%;scroll-snap-align:center;margin:0;display:grid;place-items:center;padding:0 12px;position:relative}
+.track img{max-height:100%;max-width:100%;object-fit:contain}
+.df{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px 18px}
+.df button{width:48px;height:44px;border:1px solid #444a51;background:none;color:#fff;font-size:20px;cursor:pointer}
+#cnt{font-size:15px;color:#bdb8b0}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <a class="logo" href="#inicio" aria-label="Constructora Casa Campo, inicio"><img src="img/CasaCampo_logo_oscuro.png" alt="Constructora Casa Campo"></a>
+ <nav aria-label="Secciones">
+  <a href="#servicios">Servicios</a><a href="#obras">Obras</a><a href="#trabajo">Cómo trabajamos</a><a href="#empresa">Empresa</a><a href="#clientes">Clientes</a><a class="cta" href="#contacto">Contacto</a>
+ </nav>
+</div></header>
+
+<section class="hero" id="inicio">
+ <img src="img/g/obra06_012.jpg" alt="Galpón en panelería isotérmica construido para un packing de cerezas en Buin">
+ <div class="in band" style="padding-block:clamp(40px,7vw,88px)">
+  <h1>Construcción y mantención para la agroindustria</h1>
+  <p>Mantenciones, galpones en panelería isotérmica, salas de proceso, oficinas y remodelaciones para packings, agrícolas, industrias y particulares. Trato directo con los dueños y respuesta rápida ante emergencias.</p>
+  <div class="acts"><a class="btn p" href="https://wa.me/56961551539" target="_blank" rel="noopener">Escríbenos por WhatsApp</a><a class="btn g" href="#obras">Ver obras</a></div>
+  <div class="facts">
+   <div><b>2020</b><span>en la agroindustria desde</span></div>
+   <div><b>4 h</b><span>respuesta ante emergencias</span></div>
+   <div><b>3</b><span>regiones atendidas</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="servicios"><div class="in">
+ <h2>Servicios</h2>
+ <p class="lead">Nuestro foco es la mantención de sus instalaciones, para que su proceso no se detenga. También construimos obras completas o por etapas, desde el movimiento de tierra hasta las terminaciones.</p>
+ <div class="mnt">
+  <div class="mh"><h3>Mantención de instalaciones</h3><p>Mantenemos en operación packings, cámaras de frío, agrícolas e industrias. Ante una emergencia que puede detener su proceso respondemos rápido, en algunos casos dentro de 4 horas.</p></div>
+  <ul><li>Reparación de matrices</li><li>Habilitación de accesos</li><li>Protección de puertas de cámaras</li><li>Instalación y mantención de puertas de cámaras</li><li>Instalación de cierres perimetrales</li><li>Fabricación y armado de jaulas para cierres de zonas peligrosas</li><li>Reparación de radieres y pavimentos</li><li>Reparación y mantención de cubiertas y techos por goteras o lluvias</li><li>Retiro de asbesto</li><li>Demarcación de pisos</li><li>Reparaciones de hojalatería</li><li>Fabricación e instalación de rejillas de desagüe</li></ul>
+ </div>
+ <h3 class="sub">Construcción y obras</h3>
+ <div class="srv" id="srv"></div>
+</div></section>
+
+<section class="band" id="obras"><div class="in">
+ <div class="ohead">
+  <div><h2>Obras</h2><p class="lead" style="margin:0">Una selección de trabajos de 2021 a 2026, mostrados desde el inicio hasta la entrega. Toque una obra para ver su avance.</p></div>
+ </div>
+ <div class="filt" id="filt" role="group" aria-label="Filtrar obras"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band" id="trabajo"><div class="in">
+ <h2>Cómo trabajamos</h2>
+ <p class="lead">Un solo equipo responsable de principio a fin, con trato directo con los dueños y seguimiento en terreno de un Constructor Civil e ITO.</p>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="empresa"><div class="in">
+ <h2>Empresa</h2>
+ <p class="lead">Constructora Casa Campo nació en 2020 de la necesidad de las empresas de la agroindustria de contar con una empresa dedicada a sus mantenciones constructivas, que gestione las soluciones de principio a fin. Hoy trabajamos para packings, agrícolas, industrias y particulares.</p>
+ <div class="mv">
+  <article id="mision"><h3>Misión</h3><p>Somos una constructora que, desde 2020, entrega soluciones de construcción y mantención a packings, empresas agrícolas, industrias y particulares, con trato directo con los dueños. Respondemos rápido, incluso ante emergencias que pueden detener un proceso productivo, y nos adaptamos a los tiempos y necesidades de cada cliente.</p></article>
+  <article id="vision"><h3>Visión</h3><p>Ser la primera empresa que llama el campo chileno cuando necesita construir, mantener o resolver una emergencia, adelantándonos a sus nuevas necesidades.</p></article>
+ </div>
+ <div class="team">
+  <article><div class="av">JP</div><div><h3>José Luis Piña</h3><p>Gerente general · Administrador de empresas</p></div></article>
+  <article><div class="av">RR</div><div><h3>Ronald Ramírez</h3><p>Gerente de operaciones · Constructor Civil - ITO</p></div></article>
+ </div>
+ <div class="vals"><h3>Nuestros valores</h3><div><article><b>Compromiso</b><p>Cumplimos lo que acordamos, en plazo y calidad.</p></article><article><b>Respuesta rápida</b><p>Estamos cuando el cliente nos necesita, incluso en una emergencia.</p></article><article><b>Seguridad</b><p>Cuidamos a nuestro equipo y a las personas en cada obra.</p></article><article><b>Flexibilidad</b><p>Nos adaptamos a los tiempos y procesos de cada cliente.</p></article></div></div>
+ <div class="zonas"><span>Región Metropolitana</span><span>Región de O’Higgins</span><span>Región del Maule</span></div>
+</div></section>
+
+<section class="band" id="clientes"><div class="in">
+ <h2>Han confiado en nosotros</h2>
+ <p class="lead">Empresas y particulares para quienes hemos ejecutado obras.</p>
+ <div class="cli" id="cli"></div>
+ <p class="note">Referencias con nombre y teléfono de contacto disponibles a solicitud.</p>
+</div></section>
+
+<section class="band" id="contacto"><div class="in cgrid">
+ <div>
+  <h2>Conversemos su próxima obra</h2>
+  <p class="lead">Visitamos sus instalaciones, revisamos sus proyectos y necesidades de mantención, y preparamos una propuesta a la medida.</p>
+ </div>
+ <div class="cbox">
+  <dl>
+   <div><dt>Correo</dt><dd><a href="mailto:contacto@constructoracasacampo.com">contacto@constructoracasacampo.com</a></dd></div>
+   <div><dt>Teléfono y WhatsApp</dt><dd><a href="tel:+56961551539">+56 9 6155 1539</a></dd></div>
+   <div><dt>Contacto</dt><dd>Ronald Ramírez · José Luis Piña</dd></div>
+  </dl>
+  <div class="cacts"><a class="btn p" href="https://wa.me/56961551539" target="_blank" rel="noopener">Escribir por WhatsApp</a><button class="btn p" id="copy" type="button">Copiar correo</button></div>
+ </div>
+</div></section>
+
+<footer class="band" style="padding-block:32px"><div class="in">
+ <img src="img/CasaCampo_logo_oscuro.png" alt="Constructora Casa Campo">
+ <span>Construcción y servicios generales · Región Metropolitana, O’Higgins y Maule</span>
+</div></footer>
+
+<dialog id="dlg" aria-label="Galería de la obra"><div class="dlg">
+ <div class="dh"><div><span class="k" id="dk"></span><h3 id="dt"></h3><p id="dd"></p></div><button class="x" id="close" type="button" aria-label="Cerrar">×</button></div>
+ <div class="track" id="track"></div>
+ <div class="df"><button id="prev" type="button" aria-label="Foto anterior">‹</button><span id="cnt"></span><button id="next" type="button" aria-label="Foto siguiente">›</button></div>
+</div></dialog>
+
+<script>
+{
+const SRV=[
+ ['Galpones en panelería isotérmica','Packings, prefríos, salas de proceso y envasado en panel Isopol: muros, cielos y puertas.','M6 34 L32 14 L58 34 M12 30 V54 H52 V30 M24 54 V38 H40 V54'],
+ ['Obra gruesa y fundaciones','Excavaciones, fundaciones, sobrecimientos, albañilería y estructura de techumbre.','M8 52 H56 M12 52 V40 H52 V52 M18 40 V28 H46 V40 M24 28 V18 H40 V28'],
+ ['Radieres y pavimentos','Radieres, andenes de carga, cuadratura de pisos y revestimientos cerámicos y porcelanato.','M6 46 L32 34 L58 46 L32 58 Z M6 46 V40 L32 28 L58 40 V46'],
+ ['Estructuras metálicas y altillos','Exoesqueletos, envigados, altillos de oficinas y estructuras Metalcom.','M10 54 V14 M54 54 V14 M10 14 H54 M10 34 H54 M10 14 L32 34 L54 14 M10 34 L32 54 L54 34'],
+ ['Oficinas, comedores y baños','Construcción y habilitación de espacios para el personal, con terminaciones completas.','M8 54 V18 H56 V54 Z M8 30 H56 M22 30 V54 M38 30 V54 M14 22 H20 M28 22 H34'],
+ ['Remodelaciones y terminaciones','Casas, hoteles y comedores: tabiquería, revestimientos, pisos, pintura y cocinas.','M14 50 L42 22 L50 30 L22 58 H14 Z M38 26 L46 34 M44 16 L54 26']
+];
+document.getElementById('srv').innerHTML=SRV.map(([t,d,p])=>`<article><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" style="color:var(--bro)" aria-hidden="true"><path d="${p}"/></svg><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+
+const STEPS=[
+ ['Visita y levantamiento','Conocemos sus instalaciones y necesidades en terreno.'],
+ ['Propuesta y presupuesto','Presupuesto detallado y carta Gantt con plazos claros.'],
+ ['Ejecución','Obra en terreno con seguimiento técnico e informes de avance.'],
+ ['Entrega y mantención','Recepción conforme y apoyo en la mantención posterior.']
+];
+document.getElementById('steps').innerHTML=STEPS.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+/* f: carpeta de fotos, c: foto de portada, n: fotos en orden de avance */
+const OBRAS=[
+ {t:'Quelen Fruit, packing Merquén',k:'Agroindustria',y:'2021–2022',l:'Paine, Región Metropolitana',d:'Construcción de oficinas, comedores, baños y bodega de químicos, con terminaciones generales.',f:'obra08',c:'055',n:['001','007','016','024','034','055','056','069','085']},
+ {t:'Agrícola San Ricardo',k:'Oficinas',y:'2022',l:'San Rafael, Talca, Región del Maule',d:'Terminaciones de la construcción de oficinas.',f:'obra01',c:'029',n:['001','004','011','018','019','025','029','032','033','036']},
+ {t:'Casa Provenzal',k:'Remodelación',y:'2022–2024',l:'Club de Golf Las Araucarias, Linderos',d:'Remodelación con cambio de pisos, revestimientos y pintura.',f:'obra04',c:'073',n:['015','019','024','052','066','071','072','073','075']},
+ {t:'Pacific Nut',k:'Agroindustria',y:'2023',l:'San Francisco de Mostazal, Región de O’Higgins',d:'Revestimiento en panelería de la sala de proceso de nueces.',f:'obra07',c:'011',n:['002','004','005','008','011','012','016','017','021']},
+ {t:'Vino Bello',k:'Pavimentos',y:'2023',l:'Santa Cruz, Región de O’Higgins',d:'Cuadratura de radieres e instalación de porcelanato en corredores y terrazas.',f:'obra09',c:'027',n:['004','007','011','014','016','018','024','027','028']},
+ {t:'Vivienda en Santa Cruz',k:'Obra gruesa',y:'2024',l:'Santa Cruz, Región de O’Higgins',d:'Obra gruesa de vivienda: excavaciones, fundaciones, albañilería y estructura de techumbre.',f:'obra03',c:'050',n:['005','009','017','018','019','027','034','036','050']},
+ {t:'El Carmelo, Yerbas Buenas',k:'Agroindustria',y:'2024',l:'Yerbas Buenas, Región del Maule',d:'Andén de carga, prefríos y patio de enmallado.',f:'obra05',c:'017',n:['001','004','005','013','015','017','024','030','032','035']},
+ {t:'El Carmelo, Buin',k:'Agroindustria',y:'2024',l:'Buin, Región Metropolitana',d:'Galpón en panelería Isopol para el montaje de un packing de cerezas, con andenes de carga.',f:'obra06',c:'012',n:['001','007','008','012','017','018','027','030','038','041','042']},
+ {t:'Agrovic',k:'Oficinas',y:'2024',l:'San Miguel El Huique, Región de O’Higgins',d:'Altillo de oficinas sobre oficinas existentes, con exoesqueleto metálico fabricado para el envigado.',f:'obra02',c:'011',n:['001','006','009','011','015','015c','053','054','059','063','075','080','088']},
+ {t:'Vivienda particular, Chépica',k:'Remodelación',y:'2024–2025',l:'Chépica, Región de O’Higgins',d:'Remodelación completa: demolición interior, terminaciones, cocina, baños y quincho con piso de ladrillo.',f:'obra15',c:'125',n:['042','052','087','112','125','151','157','169','185']},
+ {t:'Agrícola S y G',k:'Oficinas',y:'2025–2026',l:'San Miguel El Huique, Palmilla, Región de O’Higgins',d:'Oficinas en dos pisos con estructura Metalcom: radier, estructura, revestimiento exterior y terminaciones.',f:'obra10',c:'249',n:['023','054','131','155','175','179','249','267','272']},
+ {t:'Pacific Nut, sala de envasado',k:'Agroindustria',y:'2026',l:'San Francisco de Mostazal, Región de O’Higgins',d:'Revestimiento de la sala de envasado en panelería Isopol: muros, cielo y puertas.',f:'obra14',c:'092',n:['008','032','044','049','057','067','080','088','092']},
+ {t:'Hotel Viña La Playa',k:'Hotelería',y:'2026',l:'Peralillo, Región de O’Higgins',d:'Remodelación de 14 habitaciones y del bar del hotel.',f:'obra13',c:'140',n:['011','020','038','055','140','153','172','178','182','200','208']},
+ {t:'El Carmelo, Yerbas Buenas · Comedor',k:'Remodelación',y:'2026',l:'Yerbas Buenas, Región del Maule',d:'Remodelación del comedor del personal: tabiquería, revestimientos y terminaciones.',f:'obra12',c:'043',n:['005','012','019','023','030','038','043','049','053']},
+ {t:'El Carmelo, Buin · Cielo y muros',k:'Agroindustria',y:'2026',l:'Buin, Región Metropolitana',d:'Cambio de cielo y revestimiento de muros en panel Isopol.',f:'obra11',c:'091',n:['027','036','040','045','050','064','080','087','091']}
+].reverse();
+
+const LOGOS={'Pacific Nut':'img/cli/pacific-nut.png','Viña Sutil':'img/cli/vina-sutil.png','Hotel Viña La Playa':'img/cli/hotel-vina-la-playa.png','Top Wine Group':'img/cli/top-wine-group.png','Quelen Fruit':'img/cli/quelen-fruit.png','Vino Bello':'img/cli/vino-bello.png','Agrovic':'img/cli/agrovic.png','Empresas Agua Santa':'img/cli/agua-santa.png'};
+const CAP={};
+const CLI=['Pacific Nut','Quelen Fruit','Top Wine Group','Viña Sutil','Hotel Viña La Playa','Vino Bello','Agrovic','Empresas Agua Santa','Agrícola San Ricardo','Agrícola S y G'];
+document.getElementById('cli').innerHTML=CLI.map(c=>LOGOS[c]?`<span class="lg"><img src="${LOGOS[c]}" alt="${c}">${CAP[c]?`<small>${CAP[c]}</small>`:''}</span>`:`<span>${c}</span>`).join('');
+
+const grid=document.getElementById('grid'),filt=document.getElementById('filt');
+const tipos=['Todas',...new Set(OBRAS.map(o=>o.k))];
+let tipo='Todas';
+function draw(){
+ filt.innerHTML=tipos.map(t=>`<button type="button" aria-pressed="${t===tipo}" data-t="${t}">${t}</button>`).join('');
+ grid.innerHTML=OBRAS.map((o,i)=>tipo!=='Todas'&&o.k!==tipo?'':`<button class="card" type="button" data-i="${i}"><div class="ph"><img loading="lazy" src="img/c/${o.f}_${o.c}.jpg" alt="${o.t}"></div><div class="tx"><span class="k">${o.k} · ${o.y}</span><h3>${o.t}</h3><p class="pl">${o.l}</p><div class="more">Ver ${o.n.length} fotos del avance</div></div></button>`).join('');
+}
+draw();
+filt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){tipo=b.dataset.t;draw()}});
+
+const dlg=document.getElementById('dlg'),track=document.getElementById('track'),cnt=document.getElementById('cnt');
+let cur=null,idx=0;
+function open(i){
+ cur=OBRAS[i];idx=0;
+ document.getElementById('dk').textContent=cur.k+' · '+cur.y+' · '+cur.l;
+ document.getElementById('dt').textContent=cur.t;
+ document.getElementById('dd').textContent=cur.d;
+ track.innerHTML=cur.n.map((n,j)=>`<figure><img src="img/g/${cur.f}_${n}.jpg" alt="${cur.t}, foto ${j+1} de ${cur.n.length}" ${j>1?'loading="lazy"':''}></figure>`).join('');
+ cnt.textContent='1 de '+cur.n.length;
+ dlg.showModal();track.scrollLeft=0;
+}
+function go(d){if(!cur)return;idx=Math.max(0,Math.min(cur.n.length-1,idx+d));track.children[idx].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})}
+track.addEventListener('scroll',()=>{if(!cur)return;idx=Math.round(track.scrollLeft/track.clientWidth);cnt.textContent=(idx+1)+' de '+cur.n.length},{passive:true});
+grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
+document.getElementById('prev').onclick=()=>go(-1);
+document.getElementById('next').onclick=()=>go(1);
+document.getElementById('close').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+
+document.getElementById('copy').onclick=async e=>{
+ try{await navigator.clipboard.writeText('contacto@constructoracasacampo.com');e.target.textContent='Correo copiado'}
+ catch{e.target.textContent='contacto@constructoracasacampo.com'}
+};
+}
+</script>
+</body>
+</html>
