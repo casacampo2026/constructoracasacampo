@@ -244,14 +244,14 @@ dialog::backdrop{background:rgba(10,12,14,.82)}
 <script>
 {
 const SRV=[
- ['Galpones en panelería isotérmica','Packings, prefríos, salas de proceso y envasado en panel Isopol: muros, cielos y puertas.','M6 34 L32 14 L58 34 M12 30 V54 H52 V30 M24 54 V38 H40 V54'],
- ['Obra gruesa y fundaciones','Excavaciones, fundaciones, sobrecimientos, albañilería y estructura de techumbre.','M8 52 H56 M12 52 V40 H52 V52 M18 40 V28 H46 V40 M24 28 V18 H40 V28'],
- ['Radieres y pavimentos','Radieres, andenes de carga, cuadratura de pisos y revestimientos cerámicos y porcelanato.','M6 46 L32 34 L58 46 L32 58 Z M6 46 V40 L32 28 L58 40 V46'],
- ['Estructuras metálicas y altillos','Exoesqueletos, envigados, altillos de oficinas y estructuras Metalcom.','M10 54 V14 M54 54 V14 M10 14 H54 M10 34 H54 M10 14 L32 34 L54 14 M10 34 L32 54 L54 34'],
- ['Oficinas, comedores y baños','Construcción y habilitación de espacios para el personal, con terminaciones completas.','M8 54 V18 H56 V54 Z M8 30 H56 M22 30 V54 M38 30 V54 M14 22 H20 M28 22 H34'],
- ['Remodelaciones y terminaciones','Casas, hoteles y comedores: tabiquería, revestimientos, pisos, pintura y cocinas.','M14 50 L42 22 L50 30 L22 58 H14 Z M38 26 L46 34 M44 16 L54 26']
+ ['Galpones en panelería isotérmica','Packings, prefríos, salas de proceso y envasado en panel Isopol: muros, cielos y puertas.','M4 56 H60 M8 56 V26 L32 12 L56 26 V56 M8 26 H56 M18 26 V56 M46 26 V56 M24 56 V38 H40 V56 M32 38 V56 M28 18 H36'],
+ ['Obra gruesa y fundaciones','Excavaciones, fundaciones, sobrecimientos, albañilería y estructura de techumbre.','M4 36 H60 M8 36 L12 40 M16 36 L20 40 M44 36 L48 40 M52 36 L56 40 M18 58 V50 H46 V58 Z M26 50 V36 M38 50 V36 M26 36 V8 H38 V36 M26 15 H38 M26 22 H38 M26 29 H38 M32 8 V15 M32 22 V29'],
+ ['Radieres y pavimentos','Radieres, andenes de carga, cuadratura de pisos y revestimientos cerámicos y porcelanato.','M4 42 L22 28 H60 L42 42 Z M4 42 V48 H42 V42 M42 48 L60 34 V28 M16 42 L34 28 M29 42 L47 28 M13 35 H51'],
+ ['Estructuras metálicas y altillos','Exoesqueletos, envigados, altillos de oficinas y estructuras Metalcom.','M8 58 V30 M56 58 V30 M4 30 H60 M8 30 L32 12 L56 30 M20 30 L20 21 M32 30 V12 M44 30 V21 M8 30 L20 21 M20 30 L32 12 M44 30 L32 12 M56 30 L44 21 M8 46 H56 M8 46 L4 46 M24 46 V58 M40 46 V58'],
+ ['Oficinas, comedores y baños','Construcción y habilitación de espacios para el personal, con terminaciones completas.','M6 58 H58 M10 58 V14 H54 V58 M10 22 H54 M16 28 H26 V38 H16 Z M30 28 H40 V38 H30 Z M44 28 H50 V38 H44 Z M16 44 H26 V52 H16 Z M34 58 V44 H46 V58 M43 51 H44'],
+ ['Remodelaciones y terminaciones','Casas, hoteles y comedores: tabiquería, revestimientos, pisos, pintura y cocinas.','M6 12 V46 L28 58 L58 44 M6 46 L28 36 V8 M28 36 L58 44 M34 10 H54 V18 H34 Z M54 14 H58 V24 H44 V30 M42 30 H46 V40 H42 Z']
 ];
-document.getElementById('srv').innerHTML=SRV.map(([t,d,p])=>`<article><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" style="color:var(--bro)" aria-hidden="true"><path d="${p}"/></svg><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+document.getElementById('srv').innerHTML=SRV.map(([t,d,p])=>`<article><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" style="color:var(--bro)" aria-hidden="true"><path d="${p}"/></svg><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
 
 const STEPS=[
  ['Visita y levantamiento','Conocemos sus instalaciones y necesidades en terreno.'],
