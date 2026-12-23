@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://constructoracasacampo.com/sitemap.xml

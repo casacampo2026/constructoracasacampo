@@ -1,11 +1,20 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Constructora Casa Campo</title>
+<title>Constructora en O’Higgins, Maule y Santiago | Casa Campo</title>
 <meta name="claude:search" content="Sitio web de una constructora chilena de construcción y mantención para la agroindustria, oficinas y viviendas. Muestra servicios, un portafolio de quince obras con galerías de fotos por etapa de avance, la empresa y el contacto. Diseño sobrio en grafito y bronce con fotos de galpones y oficinas.">
-<meta name="description" content="Constructora Casa Campo: construcción y servicios generales para la agroindustria, oficinas y viviendas en las regiones Metropolitana, de O'Higgins y del Maule.">
+<meta name="description" content="Empresa constructora para la agroindustria, oficinas y viviendas: galpones en panel isotérmico, radieres, remodelaciones y mantención en O’Higgins, Maule y Región Metropolitana.">
+<link rel="canonical" href="https://constructoracasacampo.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Constructora Casa Campo">
+<meta property="og:title" content="Constructora en O’Higgins, Maule y Santiago | Casa Campo">
+<meta property="og:description" content="Empresa constructora para la agroindustria, oficinas y viviendas: galpones en panel isotérmico, radieres, remodelaciones y mantención en O’Higgins, Maule y Región Metropolitana.">
+<meta property="og:url" content="https://constructoracasacampo.com/">
+<meta property="og:image" content="https://constructoracasacampo.com/img/g/obra06_012.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "@id": "https://constructoracasacampo.com/#empresa", "name": "Constructora Casa Campo", "url": "https://constructoracasacampo.com/", "logo": "https://constructoracasacampo.com/img/favicon-512.png", "image": "https://constructoracasacampo.com/img/g/obra06_012.jpg", "description": "Empresa constructora para la agroindustria, oficinas y viviendas: galpones en panel isotérmico, radieres, remodelaciones y mantención en O’Higgins, Maule y Región Metropolitana.", "telephone": "+56938724430", "email": "contacto@constructoracasacampo.com", "foundingDate": "2020", "areaServed": [{"@type": "AdministrativeArea", "name": "Región Metropolitana, Chile"}, {"@type": "AdministrativeArea", "name": "Región de O’Higgins, Chile"}, {"@type": "AdministrativeArea", "name": "Región del Maule, Chile"}], "knowsAbout": ["Galpones en panelería isotérmica", "Obra gruesa y fundaciones", "Radieres y pavimentos", "Estructuras metálicas y altillos", "Oficinas, comedores y baños", "Remodelaciones y terminaciones", "Mantención de instalaciones agroindustriales"]}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
@@ -293,7 +302,7 @@ const tipos=['Todas',...new Set(OBRAS.map(o=>o.k))];
 let tipo='Todas';
 function draw(){
  filt.innerHTML=tipos.map(t=>`<button type="button" aria-pressed="${t===tipo}" data-t="${t}">${t}</button>`).join('');
- grid.innerHTML=OBRAS.map((o,i)=>tipo!=='Todas'&&o.k!==tipo?'':`<button class="card" type="button" data-i="${i}"><div class="ph"><img loading="lazy" src="img/c/${o.f}_${o.c}.jpg" alt="${o.t}"></div><div class="tx"><span class="k">${o.k} · ${o.y}</span><h3>${o.t}</h3><p class="pl">${o.l}</p><div class="more">Ver ${o.n.length} fotos del avance</div></div></button>`).join('');
+ grid.innerHTML=OBRAS.map((o,i)=>tipo!=='Todas'&&o.k!==tipo?'':`<button class="card" type="button" data-i="${i}"><div class="ph"><img loading="lazy" src="img/c/${o.f}_${o.c}.jpg" alt="${o.t}: ${o.d} ${o.l}"></div><div class="tx"><span class="k">${o.k} · ${o.y}</span><h3>${o.t}</h3><p class="pl">${o.l}</p><div class="more">Ver ${o.n.length} fotos del avance</div></div></button>`).join('');
 }
 draw();
 filt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){tipo=b.dataset.t;draw()}});
